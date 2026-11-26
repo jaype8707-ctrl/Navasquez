@@ -1,0 +1,22 @@
+:root
+body {
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: #4CAF50;
+    text-align: center;
+}
+.container {
+    background-color:lightgray;
+    padding: 30px;
+    margin:50PX;
+    border-radius: 10px;
+}
+p{
+    color:black;
+    font size: 18px;    
+}
